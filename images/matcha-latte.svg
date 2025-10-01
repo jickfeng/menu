@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- 背景 -->
+  <rect width="300" height="300" fill="#fff0f5"/>
+  
+  <!-- 杯子 -->
+  <path d="M80,220 Q150,240 220,220 L210,120 Q150,100 90,120 Z" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  
+  <!-- 杯子手柄 -->
+  <path d="M220,150 Q240,150 250,140 Q250,130 240,120 Q240,120 220,130" fill="none" stroke="#e0e0e0" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- 牛奶 -->
+  <path d="M85,190 Q150,200 215,190 L210,140 Q150,130 90,140 Z" fill="#f5f5f5"/>
+  
+  <!-- 抹茶层 -->
+  <path d="M85,210 Q150,220 215,210 L215,190 Q150,200 85,190 Z" fill="#81c784"/>
+  
+  <!-- 抹茶粉装饰 -->
+  <path d="M130,180 C140,170 160,170 170,180 C180,170 200,175 190,185 C180,195 120,195 110,185 C120,175 130,175 130,180 Z" fill="#66bb6a" fill-opacity="0.7"/>
+  
+  <!-- 抹茶叶子装饰 -->
+  <path d="M150,150 C155,130 175,130 180,150 C185,130 205,135 200,155 C195,175 155,175 150,155 C145,175 105,170 110,150 C115,130 135,130 140,150 C145,130 150,135 150,150 Z" fill="none" stroke="#4caf50" stroke-width="2"/>
+  
+  <!-- 热气 -->
+  <path d="M130,120 Q135,100 140,115" fill="none" stroke="#81c784" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M150,115 Q155,95 160,110" fill="none" stroke="#81c784" stroke-width="2" stroke-opacity="0.6"//>
+  <path d="M170,120 Q175,100 180,115" fill="none" stroke="#81c784" stroke-width="2" stroke-opacity="0.6"/>
+</svg>

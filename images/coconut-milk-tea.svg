@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- 背景 -->
+  <rect width="300" height="300" fill="#fff0f5"/>
+  
+  <!-- 杯子 -->
+  <path d="M80,220 Q150,240 220,220 L210,120 Q150,100 90,120 Z" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  
+  <!-- 杯子手柄 -->
+  <path d="M220,150 Q240,150 250,140 Q250,130 240,120 Q240,120 220,130" fill="none" stroke="#e0e0e0" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- 奶茶 -->
+  <path d="M85,200 Q150,210 215,200 L210,140 Q150,130 90,140 Z" fill="#d4a76a"/>
+  
+  <!-- 椰果层 -->
+  <path d="M85,210 Q150,220 215,210 L215,200 Q150,210 85,200 Z" fill="#f5f5dc"/>
+  
+  <!-- 椰果 -->
+  <ellipse cx="120" cy="205" rx="5" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1"/>
+  <ellipse cx="140" cy="208" rx="6" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1" transform="rotate(30, 140, 208)"/>
+  <ellipse cx="160" cy="203" rx="5" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1" transform="rotate(-20, 160, 203)"/>
+  <ellipse cx="180" cy="206" rx="6" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1"/>
+  <ellipse cx="100" cy="209" rx="5" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1" transform="rotate(45, 100, 209)"/>
+  <ellipse cx="200" cy="202" rx="6" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1" transform="rotate(-45, 200, 202)"/>
+  <ellipse cx="130" cy="212" rx="5" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1" transform="rotate(15, 130, 212)"/>
+  <ellipse cx="170" cy="211" rx="6" ry="3" fill="#fffacd" stroke="#d2b48c" stroke-width="1" transform="rotate(60, 170, 211)"/>
+  
+  <!-- 椰子装饰 -->
+  <path d="M230,90 Q250,70 240,50 Q230,30 210,40 Q200,50 220,70 Q230,80 230,90 Z" fill="#f5f5dc" stroke="#d2b48c" stroke-width="1"/>
+  <path d="M215,60 L235,60" stroke="#d2b48c" stroke-width="2"/>
+  <path d="M210,70 L240,70" stroke="#d2b48c" stroke-width="2"/>
+  
+  <!-- 热气 -->
+  <path d="M130,120 Q135,100 140,115" fill="none" stroke="#d4a76a" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M150,115 Q155,95 160,110" fill="none" stroke="#d4a76a" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M170,120 Q175,100 180,115" fill="none" stroke="#d4a76a" stroke-width="2" stroke-opacity="0.6"/>
+</svg>

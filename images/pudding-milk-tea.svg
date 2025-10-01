@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <!-- 背景 -->
+  <rect width="300" height="300" fill="#fff0f5"/>
+  
+  <!-- 杯子 -->
+  <path d="M80,220 Q150,240 220,220 L210,120 Q150,100 90,120 Z" fill="#ffffff" stroke="#e0e0e0" stroke-width="2"/>
+  
+  <!-- 杯子手柄 -->
+  <path d="M220,150 Q240,150 250,140 Q250,130 240,120 Q240,120 220,130" fill="none" stroke="#e0e0e0" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- 奶茶 -->
+  <path d="M85,190 Q150,200 215,190 L210,140 Q150,130 90,140 Z" fill="#d4a76a"/>
+  
+  <!-- 布丁层 -->
+  <path d="M85,210 Q150,220 215,210 L215,190 Q150,200 85,190 Z" fill="#ffd700"/>
+  
+  <!-- 布丁装饰 -->
+  <path d="M100,200 Q150,195 200,200" stroke="#ffed4a" stroke-width="2" fill="none"/>
+  <path d="M90,205 Q150,200 210,205" stroke="#ffed4a" stroke-width="2" fill="none"/>
+  
+  <!-- 焦糖装饰 -->
+  <path d="M120,185 C140,175 160,180 180,175" stroke="#8b4513" stroke-width="2" fill="none" stroke-opacity="0.6"/>
+  <path d="M110,190 C130,180 170,185 190,180" stroke="#8b4513" stroke-width="2" fill="none" stroke-opacity="0.6"/>
+  
+  <!-- 热气 -->
+  <path d="M130,120 Q135,100 140,115" fill="none" stroke="#d4a76a" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M150,115 Q155,95 160,110" fill="none" stroke="#d4a76a" stroke-width="2" stroke-opacity="0.6"/>
+  <path d="M170,120 Q175,100 180,115" fill="none" stroke="#d4a76a" stroke-width="2" stroke-opacity="0.6"/>
+</svg>
