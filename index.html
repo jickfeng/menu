@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>奶茶点单系统</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">
+                <i class="fas fa-coffee"></i>
+                甜蜜奶茶屋
+            </h1>
+            <nav class="nav">
+                <a href="#menu" class="nav-link">菜单</a>
+                <a href="#about" class="nav-link">关于我们</a>
+                <a href="#contact" class="nav-link">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">品味每一口甜蜜</h2>
+                    <p class="hero-subtitle">新鲜制作，口感醇厚，为您带来最纯正的奶茶体验</p>
+                    <button class="btn btn-primary" onclick="scrollToMenu()">
+                        <i class="fas fa-shopping-cart"></i>
+                        立即点单
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-coffee hero-icon"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2 class="section-title">我们的菜单</h2>
+                <div class="menu-categories">
+                    <button class="category-btn active" data-category="all">全部</button>
+                    <button class="category-btn" data-category="classic">经典奶茶</button>
+                    <button class="category-btn" data-category="fruit">果茶系列</button>
+                    <button class="category-btn" data-category="special">特色饮品</button>
+                </div>
+                
+                <div class="menu-grid" id="menuGrid">
+                    <!-- 菜单项将通过JavaScript动态生成 -->
+                </div>
+            </div>
+        </section>
+
+        <section class="cart-section">
+            <div class="container">
+                <div class="cart-container">
+                    <h3 class="cart-title">
+                        <i class="fas fa-shopping-cart"></i>
+                        购物车
+                        <span class="cart-count" id="cartCount">0</span>
+                    </h3>
+                    <div class="cart-items" id="cartItems">
+                        <div class="empty-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <p>购物车是空的</p>
+                        </div>
+                    </div>
+                    <div class="cart-footer">
+                        <div class="cart-total">
+                            <span>总计: ¥<span id="cartTotal">0.00</span></span>
+                        </div>
+                        <button class="btn btn-checkout" id="checkoutBtn" disabled>
+                            <i class="fas fa-credit-card"></i>
+                            结算
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 订单确认模态框 -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>确认订单</h3>
+                <button class="modal-close" onclick="closeOrderModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="order-summary" id="orderSummary">
+                    <!-- 订单详情将通过JavaScript生成 -->
+                </div>
+                <div class="customer-info">
+                    <h4>客户信息</h4>
+                    <div class="form-group">
+                        <label for="customerName">姓名:</label>
+                        <input type="text" id="customerName" placeholder="请输入您的姓名">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">电话:</label>
+                        <input type="tel" id="customerPhone" placeholder="请输入您的电话">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress">地址:</label>
+                        <input type="text" id="customerAddress" placeholder="请输入配送地址">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeOrderModal()">取消</button>
+                <button class="btn btn-primary" onclick="submitOrder()">确认下单</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 成功提示 -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage">操作成功！</span>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 甜蜜奶茶屋. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
